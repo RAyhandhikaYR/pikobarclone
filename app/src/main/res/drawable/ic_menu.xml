@@ -1,0 +1,42 @@
+<!-- File: app/src/main/res/drawable/ic_menu.xml -->
+<!-- Menggunakan drawable dari aset asli yang sudah termasuk background dan border -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="60dp"
+    android:height="60dp"
+    android:viewportWidth="60"
+    android:viewportHeight="60">
+  <path
+      android:pathData="M30,30m-26,0a26,26 0,1 1,52 0a26,26 0,1 1,-52 0">
+    <aapt:attr name="android:fillColor">
+      <gradient
+          android:startX="4"
+          android:startY="56"
+          android:endX="56"
+          android:endY="4"
+          android:type="linear">
+        <item android:offset="0" android:color="#FF16A75C"/>
+        <item android:offset="1" android:color="#FF9BDBB3"/>
+      </gradient>
+    </aapt:attr>
+  </path>
+  <path
+      android:pathData="M30,30m-28,0a28,28 0,1 1,56 0a28,28 0,1 1,-56 0"
+      android:strokeWidth="4"
+      android:fillColor="#00000000"
+      android:strokeColor="#ffffff"/>
+  <group android:translateX="18" android:translateY="18">
+    <path
+        android:pathData="M7,4H3C2.47,4 1.961,4.211 1.586,4.586C1.211,4.961 1,5.47 1,6V10C1,10.53 1.211,11.039 1.586,11.414C1.961,11.789 2.47,12 3,12H7C7.53,12 8.039,11.789 8.414,11.414C8.789,11.039 9,10.53 9,10V6C9,5.47 8.789,4.961 8.414,4.586C8.039,4.211 7.53,4 7,4ZM3,10V6H7V10H3Z"
+        android:fillColor="#ffffff"/>
+    <path
+        android:pathData="M17,4H13C12.47,4 11.961,4.211 11.586,4.586C11.211,4.961 11,5.47 11,6V10C11,10.53 11.211,11.039 11.586,11.414C11.961,11.789 12.47,12 13,12H17C17.53,12 18.039,11.789 18.414,11.414C18.789,11.039 19,10.53 19,10V6C19,5.47 18.789,4.961 18.414,4.586C18.039,4.211 17.53,4 17,4ZM13,10V6H17V10H13Z"
+        android:fillColor="#ffffff"/>
+    <path
+        android:pathData="M7,14H3C2.47,14 1.961,14.211 1.586,14.586C1.211,14.961 1,15.47 1,16V20C1,20.53 1.211,21.039 1.586,21.414C1.961,21.789 2.47,22 3,22H7C7.53,22 8.039,21.789 8.414,21.414C8.789,21.039 9,20.53 9,20V16C9,15.47 8.789,14.961 8.414,14.586C8.039,14.211 7.53,14 7,14ZM3,20V16H7V20H3Z"
+        android:fillColor="#ffffff"/>
+    <path
+        android:pathData="M17,14H13C12.47,14 11.961,14.211 11.586,14.586C11.211,14.961 11,15.47 11,16V20C11,20.53 11.211,21.039 11.586,21.414C11.961,21.789 12.47,22 13,22H17C17.53,22 18.039,21.789 18.414,21.414C18.789,21.039 19,20.53 19,20V16C19,15.47 18.789,14.961 18.414,14.586C18.039,14.211 17.53,14 17,14ZM13,20V16H17V20H13Z"
+        android:fillColor="#ffffff"/>
+  </group>
+</vector>

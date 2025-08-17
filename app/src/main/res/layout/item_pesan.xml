@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="12dp">
+
+        <ImageView
+            android:id="@+id/iv_pesan_icon"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_chat_bubble"
+            android:background="@drawable/rounded_green_icon_background" app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:contentDescription="Ikon Chat"/>
+        <View
+            android:id="@+id/badge_unread_message"
+            android:layout_width="8dp"
+            android:layout_height="8dp"
+            android:background="@drawable/red_circle_badge"
+            app:layout_constraintTop_toTopOf="@id/iv_pesan_icon"
+            app:layout_constraintStart_toEndOf="@id/iv_pesan_icon"
+            android:layout_marginStart="-6dp"
+            android:layout_marginTop="-4dp"
+            android:elevation="4dp"
+            android:visibility="gone"
+            />
+
+        <TextView
+            android:id="@+id/tv_pesan_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textColor="@color/message_text_dark"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            app:layout_constraintStart_toEndOf="@id/iv_pesan_icon"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:maxLines="2"
+            android:ellipsize="end"
+            tools:text="Ini Ketentuan Takbiran dan Shalat Idul Fitri Kala Pandemi COVID-19" />
+
+        <TextView
+            android:id="@+id/tv_pesan_date"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="16dp"
+            android:textColor="@color/message_date_dark"
+            android:textSize="12sp"
+            app:layout_constraintStart_toEndOf="@id/iv_pesan_icon"
+            app:layout_constraintTop_toBottomOf="@id/tv_pesan_title"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Hari ini" />
+
+        <TextView
+            android:id="@+id/tv_pesan_content_preview"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:textColor="@color/message_text_dark"
+            android:textSize="14sp"
+            app:layout_constraintStart_toEndOf="@id/iv_pesan_icon"
+            app:layout_constraintTop_toBottomOf="@id/tv_pesan_date"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:maxLines="3"
+            android:ellipsize="end"
+            tools:text="Berikut terlampir infografis panduan pelaksanaan Takbir dan Shalat Idul Fitri 1441 H. Diolah dengan sumber dari Fatwa MUI No. 28 Tahun 2020 tentang Panduan Kaifiat" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"/>
+
+</LinearLayout>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFFFF"
+    android:paddingBottom="150dp" tools:context=".PesanFragment">
+
+    <TextView
+        android:id="@+id/tv_pesan_title_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pesan"
+        android:textColor="@android:color/black"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:padding="16dp"
+        android:background="@android:color/white"
+        android:gravity="start"
+        android:elevation="2dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_pesan"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        tools:listitem="@layout/item_pesan" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_tandai_semua_dibaca"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="16dp"
+        android:layout_marginBottom="16dp"
+        android:text="Tandai Semua Dibaca"
+        android:paddingVertical="12dp"
+        android:paddingHorizontal="24dp"
+        android:background="@drawable/button_tandai_dibaca_background" app:cornerRadius="0dp"
+        android:textColor="@color/green_primary"
+        app:elevation="0dp"
+        app:backgroundTint="@null" />
+
+</LinearLayout>

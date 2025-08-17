@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+        <color name="green_primary">#16A75C</color>
+        <color name="bottom_nav_inactive_grey">#757575</color>
+        <color name="grey_icon">#B0B0B0</color>
+
+        <color name="message_item_background_light">@android:color/white</color> <color name="message_text_dark">@android:color/black</color> <color name="message_date_dark">#808080</color> <color name="chat_icon_unread">@color/green_primary</color>
+        <color name="chat_icon_read">#B0B0B0</color> <color name="read_title_color">#808080</color> <color name="read_date_color">#A0A0A0</color> <color name="read_content_color">#808080</color> <color name="red_badge">@android:color/holo_red_dark</color>
+        <color name="green_light_background">#E8F5E9</color>
+
+
+        <color name="red_button_text_color">#E53935</color>
+
+</resources>

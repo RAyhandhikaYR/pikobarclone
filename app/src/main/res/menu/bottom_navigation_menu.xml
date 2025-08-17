@@ -1,0 +1,24 @@
+<!-- File: res/menu/bottom_navigation_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_beranda"
+        android:icon="@drawable/selector_beranda_icon"
+        android:title="Beranda" />
+    <item
+        android:id="@+id/nav_pesan"
+        android:icon="@drawable/selector_pesan_icon"
+        android:title="Pesan" />
+    <!-- Item Menu dibuat kosong dan disabled -->
+    <item
+        android:id="@+id/nav_placeholder"
+        android:title=""
+        android:enabled="false"/>
+    <item
+        android:id="@+id/nav_faq"
+        android:icon="@drawable/selector_faq_icon"
+        android:title="FAQ" />
+    <item
+        android:id="@+id/nav_akun"
+        android:icon="@drawable/selector_akun_icon"
+        android:title="Akun" />
+</menu>

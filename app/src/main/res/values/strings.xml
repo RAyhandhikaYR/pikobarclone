@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PikobarClone</string>
+    <string name="desc_logo_pikobar">Logo PIKOBAR Jawa Barat</string>
+
+    <string name="account_terms_privacy_text">Dengan mencentang checkbox ketika login, maka Anda setuju dengan syarat dan ketentuan &lt;a href=\"http://www.example.com/terms\"&gt;Terms &amp; Conditions&lt;/a&gt; dan privasi data &lt;a href=\"http://www.example.com/privacy\"&gt;Data Privacy&lt;/a&gt; penggunaan aplikasi Pikobar.</string>
+
+</resources>
